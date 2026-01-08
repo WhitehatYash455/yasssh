@@ -1,0 +1,34 @@
+header {
+    background-image: linear-gradient(45deg, rgb(93, 93, 204), rgb(238, 238, 238));
+    padding: 20px;
+    border-radius: 18px;
+}
+
+#aa {
+    background-image: linear-gradient(45deg, pink, white);
+    font-weight: bold;
+    border-radius: 18px;
+    box-shadow: 5px 5px 5px black;
+}
+
+nav a {
+    margin-left: 10px;
+}
+
+section {
+    background-color: antiquewhite;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 18px;
+    text-decoration: none;
+    box-shadow: 5px 5px 5px black;
+}
+
+footer {
+    background-color: pink;
+    color: blue;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 5px 5px 5px black;
+    border-radius: 18px;
+}
